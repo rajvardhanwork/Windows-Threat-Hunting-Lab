@@ -1,0 +1,3 @@
+# Windows event log backups contain real account activity. Never upload.
+*.evtx
+token*.txt
